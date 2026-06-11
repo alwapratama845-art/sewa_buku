@@ -1,0 +1,278 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background: linear-gradient(135deg,#003b8e,#0b63d1,#8cb6ff);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.container{
+    width:900px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(8px);
+    border-radius:12px;
+    padding:25px;
+    box-shadow:0 0 15px rgba(0,0,0,0.2);
+}
+
+h1,h2,h3{
+    text-align:center;
+    color:white;
+    margin-bottom:20px;
+}
+
+p,label{
+    color:white;
+}
+
+input,
+select{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    margin-bottom:15px;
+    border:none;
+    border-radius:5px;
+    background:white;
+}
+
+input:focus{
+    outline:none;
+}
+
+button{
+    background:white;
+    color:#003b8e;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+button:hover{
+    background:#dbe8ff;
+}
+
+a{
+    color:white;
+    text-decoration:none;
+}
+
+a:hover{
+    text-decoration:underline;
+}
+
+/* LOGIN & REGISTER */
+
+.form-box{
+    width:400px;
+    margin:auto;
+}
+
+.logo{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.logo img{
+    width:100px;
+}
+
+/* DASHBOARD */
+
+.sidebar{
+    width:220px;
+    min-height:100vh;
+    background:#002b6b;
+    position:fixed;
+    left:0;
+    top:0;
+    padding:20px;
+}
+
+.sidebar h2{
+    color:white;
+    margin-bottom:30px;
+}
+
+.sidebar a{
+    display:block;
+    padding:12px;
+    margin-bottom:10px;
+    background:rgba(255,255,255,0.1);
+    border-radius:5px;
+}
+
+.sidebar a:hover{
+    background:white;
+    color:#003b8e;
+}
+
+.content{
+    margin-left:240px;
+    padding:20px;
+}
+
+.card-container{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:180px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.card h3{
+    color:#003b8e;
+}
+
+.card p{
+    color:black;
+    font-size:24px;
+    font-weight:bold;
+}
+
+/* TABEL */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+}
+
+table th{
+    background:#003b8e;
+    color:white;
+    padding:10px;
+}
+
+table td{
+    padding:10px;
+    text-align:center;
+    border:1px solid #ddd;
+}
+
+table img{
+    width:60px;
+    border-radius:5px;
+}
+
+/* BUKU USER */
+
+.buku-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:center;
+}
+
+.buku-card{
+    width:180px;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    text-align:center;
+    padding-bottom:15px;
+}
+
+.buku-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.buku-card h4{
+    margin-top:10px;
+    color:#003b8e;
+}
+
+.buku-card p{
+    color:black;
+}
+
+.buku-card button{
+    margin-top:10px;
+}
+
+/* FORM TAMBAH & EDIT */
+
+.form-data{
+    max-width:500px;
+    margin:auto;
+}
+
+/* RIWAYAT */
+
+.status{
+    font-weight:bold;
+}
+
+.status.pinjam{
+    color:orange;
+}
+
+.status.kembali{
+    color:green;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .sidebar{
+        width:100%;
+        position:relative;
+        min-height:auto;
+    }
+
+    .content{
+        margin-left:0;
+    }
+
+    .card-container{
+        justify-content:center;
+    }
+
+    .container{
+        width:100%;
+    }
+    .edit{
+    background:#28a745;
+    color:white !important;
+    padding:8px 12px;
+    text-decoration:none;
+    border-radius:5px;
+    display:inline-block;
+}
+
+.hapus{
+    background:#dc3545;
+    color:white !important;
+    padding:8px 12px;
+    text-decoration:none;
+    border-radius:5px;
+    display:inline-block;
+}
+
+.edit:hover{
+    background:#218838;
+}
+
+.hapus:hover{
+    background:#c82333;
+}
+}
